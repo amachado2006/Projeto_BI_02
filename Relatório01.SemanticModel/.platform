@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Relatório01"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7a4d6a3c-c006-49ad-8164-14b7c8f7aed7"
+  }
+}
